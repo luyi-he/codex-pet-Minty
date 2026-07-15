@@ -30,11 +30,11 @@
 
 | `idle` | `running-right` | `running-left` |
 |:---:|:---:|:---:|
-| ![待机](previews/idle.gif) | ![向右移动](previews/running-right.gif) | ![向左移动](previews/running-left.gif) |
+| <img src="previews/idle.webp" width="300" alt="待机"> | <img src="previews/running-right.webp" width="300" alt="向右移动"> | <img src="previews/running-left.webp" width="300" alt="向左移动"> |
 | `waving` | `jumping` | `failed` |
-| ![挥手](previews/waving.gif) | ![闭眼睡觉](previews/jumping.gif) | ![趴下哭泣](previews/failed.gif) |
+| <img src="previews/waving.webp" width="300" alt="挥手"> | <img src="previews/jumping.webp" width="300" alt="闭眼睡觉"> | <img src="previews/failed.webp" width="300" alt="趴下哭泣"> |
 | `waiting` | `running` | `review` |
-| ![注意提醒](previews/waiting.gif) | ![抱手点脚](previews/running.gif) | ![电脑工作](previews/review.gif) |
+| <img src="previews/waiting.webp" width="300" alt="注意提醒"> | <img src="previews/running.webp" width="300" alt="抱手点脚"> | <img src="previews/review.webp" width="300" alt="电脑工作"> |
 
 ### 版权与致谢
 
@@ -71,11 +71,11 @@ This repository is a non-commercial, fan-made Codex-pet adaptation only. It is n
 
 | `idle` | `running-right` | `running-left` |
 |:---:|:---:|:---:|
-| ![Idle](previews/idle.gif) | ![Move right](previews/running-right.gif) | ![Move left](previews/running-left.gif) |
+| <img src="previews/idle.webp" width="300" alt="Idle"> | <img src="previews/running-right.webp" width="300" alt="Move right"> | <img src="previews/running-left.webp" width="300" alt="Move left"> |
 | `waving` | `jumping` | `failed` |
-| ![Wave](previews/waving.gif) | ![Sleeping](previews/jumping.gif) | ![Crying](previews/failed.gif) |
+| <img src="previews/waving.webp" width="300" alt="Wave"> | <img src="previews/jumping.webp" width="300" alt="Sleeping"> | <img src="previews/failed.webp" width="300" alt="Crying"> |
 | `waiting` | `running` | `review` |
-| ![Attention](previews/waiting.gif) | ![Foot tap](previews/running.gif) | ![Working](previews/review.gif) |
+| <img src="previews/waiting.webp" width="300" alt="Attention"> | <img src="previews/running.webp" width="300" alt="Foot tap"> | <img src="previews/review.webp" width="300" alt="Working"> |
 
 ### Copyright and attribution
 
